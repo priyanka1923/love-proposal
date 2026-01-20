@@ -1,0 +1,1 @@
+ A Python script where my heart is the main function and you are the only parameter. Every loop brings me closer to you, every condition ends in true. No bugs, no errors—just infinite love. Will you run this program forever with me and say *Yes*? 💕
